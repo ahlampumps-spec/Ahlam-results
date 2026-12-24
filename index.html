@@ -1,306 +1,53 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ahlam | حاسبة نتائج الحملات ودراسات الحالة</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #f8f7f4;
-      --surface: #ffffff;
-      --surface-soft: #f2f0eb;
-      --border: #e6e4de;
-      --text-main: #0f172a;
-      --text-muted: #57606f;
-      --accent: #0f172a;
-      --teal: #0f766e;
-      --teal-bg: rgba(15, 118, 110, 0.09);
-      --warn: #b45309;
-      --warn-bg: rgba(180, 83, 9, 0.1);
-      --bad: #b91c1c;
-      --bad-bg: rgba(185, 28, 28, 0.1);
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: "Cairo", system-ui, sans-serif;
-      background: var(--bg);
-      color: var(--text-main);
-      line-height: 1.6;
-      padding: 28px 16px 64px;
-    }
-    .wrap { max-width: 1080px; margin: 0 auto; }
-    header {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 24px;
-      margin-bottom: 20px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-      justify-content: space-between;
-      align-items: center;
-    }
-    h1 { font-size: 1.45rem; font-weight: 800; }
-    .sub { color: var(--text-muted); font-size: 0.95rem; margin-top: 4px; }
-    .badge {
-      background: var(--teal-bg);
-      color: var(--teal);
-      font-weight: 700;
-      font-size: 0.85rem;
-      padding: 6px 12px;
-      border-radius: 999px;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-      gap: 18px;
-      margin-bottom: 22px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 20px;
-    }
-    .card h2 { font-size: 1.1rem; font-weight: 700; margin-bottom: 14px; }
-    .form-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-    }
-    label { display: flex; flex-direction: column; gap: 5px; font-size: 0.86rem; color: var(--text-muted); font-weight: 600; }
-    input, select {
-      font-family: inherit;
-      font-size: 0.95rem;
-      padding: 10px 12px;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      background: var(--bg);
-      color: var(--text-main);
-    }
-    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
-    button {
-      font-family: inherit;
-      font-weight: 700;
-      font-size: 0.92rem;
-      padding: 10px 16px;
-      border-radius: 10px;
-      border: 1px solid var(--accent);
-      cursor: pointer;
-    }
-    .btn-primary { background: var(--accent); color: #fff; }
-    .btn-ghost { background: transparent; color: var(--text-main); border-color: var(--border); }
-    .score-box {
-      background: var(--surface-soft);
-      border-radius: 14px;
-      padding: 18px;
-      margin-bottom: 14px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-    }
-    .score-num { font-size: 2.2rem; font-weight: 800; }
-    .status-pill { padding: 5px 12px; border-radius: 999px; font-weight: 700; font-size: 0.85rem; }
-    .ok { background: var(--teal-bg); color: var(--teal); }
-    .mid { background: var(--warn-bg); color: var(--warn); }
-    .low { background: var(--bad-bg); color: var(--bad); }
-    .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-    .kpi { border: 1px solid var(--border); border-radius: 12px; padding: 12px; background: var(--bg); }
-    .kpi span { display: block; font-size: 0.78rem; color: var(--text-muted); }
-    .kpi strong { font-size: 1.05rem; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
-    th, td { text-align: right; padding: 10px 8px; border-bottom: 1px solid var(--border); }
-    th { color: var(--text-muted); font-weight: 700; }
-    .empty { color: var(--text-muted); text-align: center; padding: 18px; }
-  </style>
-</head>
-<body>
-  <div class="wrap">
-    <header>
-      <div>
-        <h1>حاسبة نجاح الحملات الإعلانية</h1>
-        <p class="sub">أدخل أرقام حملتك (سلة، أمازون FBA، سناب، تيك توك، ميتا) واحسب نسبة النجاح والـ ROAS فوراً</p>
-      </div>
-      <span class="badge">تفاعلي • يُحفظ في متصفحك</span>
-    </header>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>حاسبات تسويق مجانية بالريال: ROAS ونقطة التعادل | أحلام</title>
+<meta name="description" content="13 أداة مجانية للتسويق بالأداء: بناء الفانيل وتحليل التسريب، ROAS الحقيقي، تكلفة العميل، نقطة التعادل، السكيلنج، جودة العملاء المحتملين وأكثر — بالريال السعودي ونتائج فورية.">
+<link rel="canonical" href="https://ahlampumps-spec.github.io/Ahlam-results/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="أدوات مجانية — أحلام | حاسبات تسويق بالأداء">
+<meta property="og:description" content="13 أداة مجانية للتسويق بالأداء: بناء الفانيل وتحليل التسريب، ROAS الحقيقي، تكلفة العميل، نقطة التعادل والسكيلنج — بالريال السعودي ونتائج فورية.">
+<meta property="og:url" content="https://ahlampumps-spec.github.io/Ahlam-results/">
+<meta property="og:locale" content="ar_SA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0a09; --bg2:#0e0e0c; --card:#161614; --card2:#1b1b18; --inset:#101010;
+  --line:#2a2a24; --line2:#3a382c;
+  --gold:#f5c94c; --gold2:#ffd970; --gold-dim:rgba(245,201,76,.12);
+  --text:#f4f1e8; --muted:#d9d4c7; --faint:#9e9887;
+  --green:#5fd68a; --red:#ff7a6b; --amber:#ffb454;
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:17px; line-height:1.75;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  background-image:
+    radial-gradient(900px 480px at 85% -120px, rgba(245,201,76,.14), transparent 60%),
+    radial-gradient(700px 420px at 8% 220px, rgba(245,201,76,.05), transparent 60%),
+    linear-gradient(rgba(244,241,232,.028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(244,241,232,.028) 1px, transparent 1px);
+  background-size:auto,auto,56px 56px,56px 56px;
+}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.num{font-variant-numeric:tabular-nums;letter-spacing:.01em}
+::selection{background:var(--gold);color:#141310}
 
-    <div class="grid">
-      <section class="card">
-        <h2>بيانات الحملة</h2>
-        <div class="form-grid">
-          <label>اسم الحملة
-            <input id="name" type="text" placeholder="مثال: لمبات 12W - سناب" />
-          </label>
-          <label>المنصة
-            <select id="platform">
-              <option value="سلة">سلة</option>
-              <option value="أمازون FBA">أمازون FBA</option>
-              <option value="سناب شات">سناب شات</option>
-              <option value="تيك توك">تيك توك</option>
-              <option value="ميتا / إنستغرام">ميتا / إنستغرام</option>
-            </select>
-          </label>
-          <label>الإنفاق الإعلاني (ر.س)
-            <input id="spend" type="number" min="0" step="0.01" value="1000" />
-          </label>
-          <label>الإيرادات المحققة (ر.س)
-            <input id="revenue" type="number" min="0" step="0.01" value="4500" />
-          </label>
-          <label>عدد الطلبات / التحويلات
-            <input id="orders" type="number" min="0" step="1" value="25" />
-          </label>
-          <label>الهدف المطلوب للـ ROAS
-            <input id="targetRoas" type="number" min="0.1" step="0.1" value="3.5" />
-          </label>
-        </div>
-        <div class="actions">
-          <button class="btn-primary" id="saveBtn">احسب واحفظ الحملة</button>
-          <button class="btn-ghost" id="clearBtn">مسح السجل</button>
-        </div>
-      </section>
-
-      <section class="card">
-        <h2>نتيجة التقييم الفوري</h2>
-        <div class="score-box">
-          <div>
-            <div class="sub">نسبة نجاح الحملة</div>
-            <div class="score-num" id="successScore">0%</div>
-          </div>
-          <span class="status-pill mid" id="statusPill">بانتظار الإدخال</span>
-        </div>
-        <div class="kpis">
-          <div class="kpi"><span>ROAS الفعلي</span><strong id="roasVal">0.00x</strong></div>
-          <div class="kpi"><span>صافي الربح/العائد</span><strong id="netVal">0 ر.س</strong></div>
-          <div class="kpi"><span>تكلفة الطلب (CPA)</span><strong id="cpaVal">0 ر.س</strong></div>
-        </div>
-        <p class="sub" id="adviceText" style="margin-top:12px;"></p>
-      </section>
-    </div>
-
-    <section class="card">
-      <h2>سجل الحملات المحفوظة (لأي زائر على جهازه)</h2>
-      <div style="overflow-x:auto;">
-        <table>
-          <thead>
-            <tr>
-              <th>الحملة</th>
-              <th>المنصة</th>
-              <th>الإنفاق</th>
-              <th>الإيراد</th>
-              <th>ROAS</th>
-              <th>نسبة النجاح</th>
-              <th>حذف</th>
-            </tr>
-          </thead>
-          <tbody id="rows"></tbody>
-        </table>
-      </div>
-    </section>
-  </div>
-
-  <script>
-    const KEY = "ahlam_campaigns_v1";
-    const el = (id) => document.getElementById(id);
-
-    function calcMetrics() {
-      const spend = Math.max(0, parseFloat(el("spend").value) || 0);
-      const revenue = Math.max(0, parseFloat(el("revenue").value) || 0);
-      const orders = Math.max(0, parseInt(el("orders").value, 10) || 0);
-      const target = Math.max(0.1, parseFloat(el("targetRoas").value) || 3);
-
-      const roas = spend > 0 ? revenue / spend : 0;
-      const net = revenue - spend;
-      const cpa = orders > 0 ? spend / orders : 0;
-      const rawScore = (roas / target) * 100;
-      const score = Math.max(0, Math.min(100, Math.round(rawScore)));
-
-      el("successScore").textContent = `${score}%`;
-      el("roasVal").textContent = `${roas.toFixed(2)}x`;
-      el("netVal").textContent = `${net.toFixed(0)} ر.س`;
-      el("cpaVal").textContent = orders > 0 ? `${cpa.toFixed(0)} ر.س` : "—";
-
-      const pill = el("statusPill");
-      pill.classList.remove("ok", "mid", "low");
-      if (score >= 100) {
-        pill.textContent = "ناجحة جداً — قابل للتوسع";
-        pill.classList.add("ok");
-        el("adviceText").textContent = "الحملة متفوقة على الهدف المطلوب؛ يمكنك رفع الميزانية تدريجياً مع مراقبة CPA.";
-      } else if (score >= 70) {
-        pill.textContent = "متوسطة — تحتاج تحسين";
-        pill.classList.add("mid");
-        el("adviceText").textContent = "قريبة من الهدف؛ راجعي الكلمات السلبية، الجمهور، أو صفحة الهبوط قبل زيادة الصرف.";
-      } else {
-        pill.textContent = "ضعيفة — راجع الاستهداف";
-        pill.classList.add("low");
-        el("adviceText").textContent = "العائد أقل من المطلوب؛ يفضّل إيقاف المجموعات الأضعف أو اختبار زاوية إعلانية جديدة.";
-      }
-      return { spend, revenue, roas, score };
-    }
-
-    function loadList() {
-      try { return JSON.parse(localStorage.getItem(KEY) || "[]"); }
-      catch { return []; }
-    }
-
-    function saveList(list) {
-      localStorage.setItem(KEY, JSON.stringify(list));
-      renderList();
-    }
-
-    function renderList() {
-      const list = loadList();
-      const tbody = el("rows");
-      if (!list.length) {
-        tbody.innerHTML = `<tr><td colspan="7" class="empty">لا توجد حملات محفوظة بعد — أضف أول حملة من الأعلى.</td></tr>`;
-        return;
-      }
-      tbody.innerHTML = list.map((item, i) => `
-        <tr>
-          <td>${item.name}</td>
-          <td>${item.platform}</td>
-          <td>${item.spend.toFixed(0)} ر.س</td>
-          <td>${item.revenue.toFixed(0)} ر.س</td>
-          <td>${item.roas.toFixed(2)}x</td>
-          <td><strong>${item.score}%</strong></td>
-          <td><button class="btn-ghost" style="padding:4px 10px" onclick="delItem(${i})">حذف</button></td>
-        </tr>
-      `).join("");
-    }
-
-    window.delItem = (idx) => {
-      const list = loadList();
-      list.splice(idx, 1);
-      saveList(list);
-    };
-
-    ["spend", "revenue", "orders", "targetRoas"].forEach((id) => el(id).addEventListener("input", calcMetrics));
-
-    el("saveBtn").addEventListener("click", () => {
-      const m = calcMetrics();
-      const list = loadList();
-      list.unshift({
-        name: (el("name").value || "حملة بدون اسم").trim(),
-        platform: el("platform").value,
-        spend: m.spend,
-        revenue: m.revenue,
-        roas: m.roas,
-        score: m.score
-      });
-      saveList(list);
-    });
-
-    el("clearBtn").addEventListener("click", () => {
-      localStorage.removeItem(KEY);
-      renderList();
-    });
-
-    calcMetrics();
-    renderList();
-  </script>
-</body>
-</html>
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(10,10,9,.88);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-in{display:flex;align-items:center;gap:18px;min-height:68px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
