@@ -5,670 +5,212 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:,">
-<title>حاسبات تسويق مجانية بالريال: ROAS ونقطة التعادل | أحلام</title>
-<meta name="description" content="13 أداة مجانية للتسويق بالأداء: بناء الفانيل وتحليل التسريب، ROAS الحقيقي، تكلفة العميل، نقطة التعادل، السكيلنج، جودة العملاء المحتملين وأكثر — بالريال السعودي ونتائج فورية.">
-<link rel="canonical" href="https://ahlampumps-spec.github.io/Ahlam-results/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="أدوات مجانية — أحلام | حاسبات تسويق بالأداء">
-<meta property="og:description" content="13 أداة مجانية للتسويق بالأداء: بناء الفانيل وتحليل التسريب، ROAS الحقيقي، تكلفة العميل، نقطة التعادل والسكيلنج — بالريال السعودي ونتائج فورية.">
-<meta property="og:url" content="https://ahlampumps-spec.github.io/Ahlam-results/">
-<meta property="og:locale" content="ar_SA">
+<title>حاسبات تسويق مجانية بالريال | أحلام</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0a0a09; --bg2:#0e0e0c; --card:#161614; --card2:#1b1b18; --inset:#101010;
+  --bg:#0a0a09; --card:#161614; --card2:#1b1b18; --inset:#101010;
   --line:#2a2a24; --line2:#3a382c;
   --gold:#f5c94c; --gold2:#ffd970; --gold-dim:rgba(245,201,76,.12);
   --text:#f4f1e8; --muted:#d9d4c7; --faint:#9e9887;
   --green:#5fd68a; --red:#ff7a6b; --amber:#ffb454;
-  --radius:18px;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 body{
   margin:0; background:var(--bg); color:var(--text);
-  font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
-  font-size:17px; line-height:1.75;
-  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  font-family:"Tajawal",system-ui,sans-serif; font-size:17px; line-height:1.75;
   background-image:
     radial-gradient(900px 480px at 85% -120px, rgba(245,201,76,.14), transparent 60%),
-    radial-gradient(700px 420px at 8% 220px, rgba(245,201,76,.05), transparent 60%),
     linear-gradient(rgba(244,241,232,.028) 1px, transparent 1px),
     linear-gradient(90deg, rgba(244,241,232,.028) 1px, transparent 1px);
-  background-size:auto,auto,56px 56px,56px 56px;
+  background-size:auto,56px 56px,56px 56px;
 }
-a{color:inherit}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-.num{font-variant-numeric:tabular-nums;letter-spacing:.01em}
-::selection{background:var(--gold);color:#141310}
-
-header.site{
-  position:sticky;top:0;z-index:50;
-  background:rgba(10,10,9,.88);backdrop-filter:blur(14px);
-  border-bottom:1px solid var(--line);
-}
-.header-in{display:flex;align-items:center;gap:18px;min-height:68px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
-.logo{font-weight:900;font-size:22px;text-decoration:none;white-space:nowrap;color:var(--text)}
-.logo .gold{color:var(--gold)}
-.logo small{display:block;font-size:11px;font-weight:500;color:var(--faint);line-height:1.2;letter-spacing:.04em}
-nav.main{display:flex;align-items:center;gap:4px;margin-inline-start:auto;flex-wrap:wrap}
-nav.main a{
-  text-decoration:none;color:var(--muted);font-weight:700;font-size:15.5px;
-  padding:9px 12px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center;
-  transition:color .15s,background .15s;
-}
-nav.main a:hover{color:var(--text);background:rgba(244,241,232,.06)}
-nav.main a.active{color:#141310;background:var(--gold)}
-nav.main a.wa{color:var(--gold);border:1px solid var(--line2)}
-nav.main a.wa:hover{background:var(--gold-dim);color:var(--gold2)}
-@media(max-width:860px){
-  .logo{font-size:19px}
-  nav.main{width:100%;margin-inline-start:0;gap:2px}
-  nav.main a{padding:7px 9px;font-size:13.5px;min-height:38px}
-}
-
-.hero{padding:64px 0 34px;text-align:center}
-.pill{
-  display:inline-flex;align-items:center;gap:8px;
-  border:1px solid var(--line2);background:var(--gold-dim);color:var(--gold2);
-  font-weight:800;font-size:14px;padding:6px 16px;border-radius:999px;
-}
-.pill .dot{width:8px;height:8px;border-radius:50%;background:var(--gold)}
-.hero h1{font-size:clamp(42px,7.5vw,76px);line-height:1.15;margin:20px 0 6px;font-weight:900}
-.hero h1 .gold{color:var(--gold)}
-.hero p.lead{max-width:760px;margin:12px auto 0;color:var(--muted);font-size:clamp(17px,2.4vw,20px)}
-.hero-stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:28px}
-.hero-stats span{
-  border:1px solid var(--line);background:rgba(22,22,20,.75);border-radius:999px;
-  padding:8px 18px;font-weight:700;font-size:15px;color:var(--muted);
-}
-.hero-stats b{color:var(--gold);font-weight:900}
-
-.section-head{display:flex;align-items:baseline;gap:14px;margin:44px 0 18px;flex-wrap:wrap}
-.section-head h2{font-size:clamp(26px,4vw,36px);margin:0;font-weight:900}
-.section-head p{margin:0;color:var(--faint);font-size:15.5px}
-.index-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-@media(max-width:920px){.index-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.index-grid{grid-template-columns:1fr}}
-.index-card{
-  display:flex;gap:14px;align-items:flex-start;text-decoration:none;
-  background:linear-gradient(160deg,var(--card2),var(--card));
-  border:1px solid var(--line);border-radius:var(--radius);padding:18px;
-  transition:border-color .15s,transform .15s;min-height:44px;
-}
-.index-card:hover{border-color:var(--gold);transform:translateY(-2px)}
-.index-card .n{
-  flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
-  background:var(--gold-dim);color:var(--gold);font-weight:900;font-size:16px;border:1px solid var(--line2);
-}
-.index-card h3{margin:2px 0 2px;font-size:17.5px;font-weight:800;line-height:1.4}
-.index-card p{margin:0;color:var(--faint);font-size:14px;line-height:1.6}
-.index-card .go{margin-inline-start:auto;color:var(--gold);font-weight:900;flex:none;padding-top:4px}
-
-.tool{
-  margin-top:26px;scroll-margin-top:170px;
-  background:linear-gradient(165deg,var(--card2),var(--card) 55%);
-  border:1px solid var(--line);border-radius:24px;overflow:hidden;
-}
-.tool-head{padding:26px 28px 0;display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
-.tool-head .n{
-  flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
-  background:var(--gold);color:#141310;font-weight:900;font-size:19px;
-}
-.tool-head h2{margin:0;font-size:clamp(23px,3.6vw,31px);font-weight:900;line-height:1.35}
-.tool-head .sub{margin:2px 0 0;color:var(--muted);font-size:15.5px;max-width:720px}
-.tool-tag{
-  margin-inline-start:auto;flex:none;border:1px solid var(--line2);color:var(--gold2);
-  background:var(--gold-dim);border-radius:999px;padding:4px 14px;font-size:13.5px;font-weight:800;
-}
-.tool-body{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;padding:22px 28px 8px}
-@media(max-width:880px){.tool-body{grid-template-columns:1fr}}
-.inputs{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:start}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px 64px}
+header.site{position:sticky;top:0;z-index:20;background:rgba(10,10,9,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:21px;text-decoration:none;color:var(--text)}
+.logo span{color:var(--gold)}
+nav a{color:var(--muted);text-decoration:none;font-weight:700;padding:8px 12px;border-radius:999px}
+nav a.active{background:var(--gold);color:#141310}
+.hero{padding:52px 0 26px;text-align:center}
+.hero h1{margin:12px 0 8px;font-size:clamp(34px,6vw,58px);font-weight:900;line-height:1.2}
+.hero h1 span{color:var(--gold)}
+.hero p{max-width:740px;margin:0 auto;color:var(--muted)}
+.index-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:20px 0 32px}
+.index-card{display:flex;gap:12px;align-items:flex-start;text-decoration:none;color:inherit;background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:16px;padding:16px}
+.index-card:hover{border-color:var(--gold)}
+.n{flex:none;width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--gold);color:#141310;font-weight:900}
+.index-card h3{margin:0 0 4px;font-size:16px}
+.index-card p{margin:0;color:var(--faint);font-size:13.5px}
+.tool{margin-top:22px;background:linear-gradient(165deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:22px;padding:24px}
+.tool-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.tool-head h2{margin:0;font-size:24px}
+.tag{background:var(--gold-dim);color:var(--gold2);border:1px solid var(--line2);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:800}
+.tool-body{display:grid;grid-template-columns:1.05fr .95fr;gap:20px}
+@media(max-width:860px){.tool-body{grid-template-columns:1fr}}
+.inputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 @media(max-width:520px){.inputs{grid-template-columns:1fr}}
-.field label{display:block;font-weight:700;font-size:14.5px;color:var(--muted);margin-bottom:6px;line-height:1.5}
-.input-box{position:relative}
-.input-box input{
-  width:100%;min-height:52px;border-radius:13px;border:1px solid var(--line2);
-  background:var(--inset);color:var(--text);font:inherit;font-weight:800;font-size:18px;
-  padding:10px 14px;padding-inline-end:64px;outline:none;transition:border-color .15s,box-shadow .15s;
-  font-variant-numeric:tabular-nums;
-}
-.input-box input:focus{border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-dim)}
-.input-box input::-webkit-outer-spin-button,.input-box input::-webkit-inner-spin-button{-webkit-appearance:none}
-.input-box input{-moz-appearance:textfield;appearance:textfield}
-.input-box .unit{
-  position:absolute;inset-inline-end:12px;top:50%;transform:translateY(-50%);
-  color:var(--faint);font-size:13px;font-weight:700;pointer-events:none;white-space:nowrap;
-}
-.field .hint{font-size:12.5px;color:var(--faint);margin-top:4px;line-height:1.5}
-
-.results{
-  background:rgba(10,10,9,.55);border:1px solid var(--line2);border-radius:18px;
-  padding:20px;align-self:start;
-}
-.results .r-label{font-size:13.5px;font-weight:800;color:var(--faint);letter-spacing:.02em}
-.results .r-main{font-size:clamp(34px,5vw,46px);font-weight:900;line-height:1.25;color:var(--gold)}
-.results .r-main small{font-size:17px;font-weight:800;color:var(--muted)}
-.results .r-main.pos{color:var(--green)} .results .r-main.neg{color:var(--red)}
-.r-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
-@media(max-width:420px){.r-grid{grid-template-columns:1fr}}
-.r-item{background:rgba(244,241,232,.035);border:1px solid var(--line);border-radius:13px;padding:11px 14px}
-.r-item .k{font-size:13px;color:var(--faint);font-weight:700;line-height:1.5}
-.r-item .v{font-size:20px;font-weight:900;line-height:1.4}
-.r-item .v.pos{color:var(--green)} .r-item .v.neg{color:var(--red)} .r-item .v.gold{color:var(--gold)}
-.verdict{
-  margin-top:16px;border-radius:13px;padding:12px 16px;font-size:15px;font-weight:700;line-height:1.7;
-  background:var(--gold-dim);border:1px solid var(--line2);color:var(--gold2);
-}
-.verdict.good{background:rgba(95,214,138,.1);border-color:rgba(95,214,138,.35);color:#a9ecc2}
-.verdict.bad{background:rgba(255,122,107,.1);border-color:rgba(255,122,107,.4);color:#ffc4bc}
-.tool-foot{padding:14px 28px 26px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:start}
-@media(max-width:700px){.tool-foot{grid-template-columns:1fr}}
-.read-note{color:var(--muted);font-size:15px;line-height:1.8}
-.read-note b{color:var(--gold2)}
-.formula{font-size:13.5px;color:var(--faint);margin-top:6px;line-height:1.7}
-.copy-btn{
-  font:inherit;font-weight:800;font-size:14.5px;cursor:pointer;min-height:44px;
-  background:transparent;color:var(--gold2);border:1px solid var(--line2);
-  border-radius:999px;padding:9px 20px;transition:background .15s,color .15s;white-space:nowrap;
-}
-.copy-btn:hover{background:var(--gold);color:#141310;border-color:var(--gold)}
-
-.table-wrap{margin-top:16px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
-table.scale{width:100%;border-collapse:collapse;font-size:14.5px}
-table.scale th,table.scale td{padding:10px 12px;text-align:right;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
-table.scale th{background:rgba(245,201,76,.08);color:var(--gold2);font-weight:800;font-size:13.5px;line-height:1.5}
-table.scale tr:last-child td{border-bottom:none}
-@media(max-width:640px){
-  table.scale th,table.scale td{padding:8px 7px;font-size:13px}
-  .tool-head,.tool-body,.tool-foot{padding-inline:18px}
-}
-
-.tool.featured{border-color:var(--line2);box-shadow:0 0 0 1px rgba(245,201,76,.25),0 24px 60px -30px rgba(245,201,76,.35)}
-.index-card.featured{grid-column:1/-1;border-color:var(--line2);background:radial-gradient(520px 200px at 90% -60px,rgba(245,201,76,.2),transparent 65%),linear-gradient(160deg,#211e13,var(--card))}
-.index-card.featured h3{font-size:20px}
-.index-card .new-badge{display:inline-block;background:var(--gold);color:#141310;font-size:12px;font-weight:900;border-radius:999px;padding:1px 10px;margin-inline-start:8px;vertical-align:2px}
-.funnel-body{padding:22px 28px 8px;display:grid;grid-template-columns:1.02fr .98fr;gap:26px}
-@media(max-width:980px){.funnel-body{grid-template-columns:1fr}}
-@media(max-width:640px){.funnel-body{padding-inline:18px}}
-.funnel-top{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:18px}
-@media(max-width:520px){.funnel-top{grid-template-columns:1fr}}
-.stage-head,.stage-row{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,.85fr) 40px;gap:10px;align-items:center}
-.stage-head{font-size:12.5px;font-weight:800;color:var(--faint);padding:0 2px 6px;line-height:1.5}
-.stage-row{margin-bottom:10px}
-.stage-row input{
-  width:100%;min-width:0;min-height:48px;border-radius:12px;border:1px solid var(--line2);
-  background:var(--inset);color:var(--text);font:inherit;font-weight:700;font-size:15.5px;
-  padding:8px 12px;outline:none;transition:border-color .15s,box-shadow .15s;
-}
-.stage-row input[type="number"]{font-weight:800;font-variant-numeric:tabular-nums}
-.stage-row input:focus{border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-dim)}
-.stage-row input::-webkit-outer-spin-button,.stage-row input::-webkit-inner-spin-button{-webkit-appearance:none}
-.stage-row input{-moz-appearance:textfield;appearance:textfield}
-.stage-row .bench-wrap{position:relative}
-.stage-row .bench-wrap .unit{position:absolute;inset-inline-end:10px;top:50%;transform:translateY(-50%);color:var(--faint);font-size:13px;font-weight:700;pointer-events:none}
-.stage-row .bench-wrap input{padding-inline-end:30px}
-.stage-row .bench-none{color:var(--faint);text-align:center;font-weight:800}
-.stage-remove{
-  width:40px;height:48px;border-radius:12px;border:1px solid var(--line);background:transparent;
-  color:var(--faint);font:inherit;font-size:18px;cursor:pointer;transition:all .15s;
-}
-.stage-remove:hover{color:var(--red);border-color:rgba(255,122,107,.5)}
-.stage-remove:disabled{opacity:.3;cursor:not-allowed}
-@media(max-width:560px){
-  .stage-head{display:none}
-  .stage-row{grid-template-columns:minmax(0,1fr) minmax(0,.8fr) 40px;grid-template-areas:"label label remove" "count bench remove"}
-  .stage-row .f-label{grid-area:label}.stage-row .f-count{grid-area:count}
-  .stage-row .bench-wrap,.stage-row .bench-none{grid-area:bench}.stage-row .stage-remove{grid-area:remove;height:100%}
-}
-.funnel-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
-.funnel-btn{
-  font:inherit;font-weight:800;font-size:14.5px;cursor:pointer;min-height:44px;
-  border-radius:999px;padding:9px 20px;border:1px solid var(--line2);
-  background:var(--gold-dim);color:var(--gold2);transition:all .15s;
-}
-.funnel-btn:hover{background:var(--gold);color:#141310}
-.funnel-btn.ghost{background:transparent;color:var(--muted)}
-.funnel-btn.ghost:hover{color:var(--text);border-color:var(--muted)}
-.funnel-warn{
-  display:none;margin-top:14px;border-radius:13px;padding:11px 16px;font-size:14.5px;font-weight:700;line-height:1.7;
-  background:rgba(255,180,84,.1);border:1px solid rgba(255,180,84,.4);color:#ffd9a8;
-}
-.funnel-warn.show{display:block}
-.funnel-visual{padding:8px 28px 4px}
-@media(max-width:640px){.funnel-visual{padding-inline:18px}}
-.funnel-visual h3,.leak-list-wrap h3{font-size:19px;font-weight:900;margin:18px 0 4px}
-.funnel-visual .scale-note{color:var(--faint);font-size:13.5px;margin:0 0 14px}
-.fbar-row{margin-bottom:4px}
-.fbar-meta{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;font-size:14.5px;line-height:1.6}
-.fbar-meta .fname{font-weight:900}
-.fbar-meta .fcount{color:var(--gold2);font-weight:900;font-variant-numeric:tabular-nums}
-.fbar-meta .fcost{color:var(--faint);font-size:13px;font-weight:700}
-.fbar-track{background:rgba(244,241,232,.05);border:1px solid var(--line);border-radius:10px;height:26px;overflow:hidden}
-.fbar-fill{height:100%;border-radius:9px;min-width:34px;background:linear-gradient(90deg,#8a6d1f,var(--gold));transition:width .35s ease}
-.fbar-row.leak .fbar-track{border-color:rgba(255,122,107,.55)}
-.fbar-row.leak .fbar-fill{background:linear-gradient(90deg,#8a352b,var(--red))}
-.fbar-row.leak .fname{color:#ffc4bc}
-.ftrans{display:flex;gap:8px 16px;flex-wrap:wrap;align-items:center;padding:5px 6px 9px 6px;font-size:13.5px;color:var(--muted);line-height:1.6}
-.ftrans .arrow{color:var(--gold);font-weight:900}
-.ftrans b{color:var(--text);font-variant-numeric:tabular-nums}
-.ftrans .drop{color:var(--red);font-weight:800}
-.ftrans .ok{color:var(--green);font-weight:800}
-.ftrans .below{color:var(--amber);font-weight:800}
-.leak-list-wrap{padding:4px 28px 10px}
-@media(max-width:640px){.leak-list-wrap{padding-inline:18px}}
-.leak-item{display:grid;grid-template-columns:42px 1fr;gap:14px;background:rgba(10,10,9,.5);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:12px}
-.leak-item.top{border-color:rgba(255,122,107,.55);background:rgba(255,122,107,.06)}
-.leak-item .rank{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:var(--gold-dim);border:1px solid var(--line2);color:var(--gold);font-weight:900;font-size:17px}
-.leak-item.top .rank{background:rgba(255,122,107,.15);border-color:rgba(255,122,107,.5);color:#ffc4bc}
-.leak-item h4{margin:2px 0 4px;font-size:17px;font-weight:900;line-height:1.5}
-.leak-item .leak-nums{color:var(--muted);font-size:14.5px;line-height:1.75}
-.leak-item .leak-nums b{color:var(--gold2);font-variant-numeric:tabular-nums}
-.leak-item .leak-fix{color:var(--muted);font-size:14.5px;line-height:1.8;margin-top:6px}
-.leak-item .leak-fix b{color:var(--text)}
-.leak-priority{display:inline-block;background:var(--red);color:#1a0d0a;font-size:12.5px;font-weight:900;border-radius:999px;padding:1px 11px;margin-inline-start:8px;vertical-align:2px}
-.leak-priority.second{background:var(--amber);color:#1c1206}
-.leak-guide{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
-@media(max-width:760px){.leak-guide{grid-template-columns:1fr}}
-.leak-guide .lg-box{background:rgba(244,241,232,.03);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
-.leak-guide h5{margin:0 0 8px;font-size:14.5px;font-weight:900;color:var(--gold2)}
-.leak-guide ul,.leak-guide ol{margin:0;padding-inline-start:20px;color:var(--muted);font-size:14px;line-height:1.75}
-.try-first{display:inline-block;background:var(--gold);color:#141310;font-size:12px;font-weight:900;border-radius:999px;padding:0 9px;margin-inline-end:6px;white-space:nowrap}
-.leak-check{margin-top:12px;font-size:14px;color:var(--muted);line-height:1.75;background:var(--gold-dim);border:1px solid var(--line2);border-radius:12px;padding:10px 14px}
-.leak-check b{color:var(--gold2)}
-details.leak-more{margin-top:12px}
-details.leak-more>summary{cursor:pointer;font-weight:800;font-size:14.5px;color:var(--gold2);min-height:44px;display:flex;align-items:center;list-style:none}
-.leak-ref-wrap{padding:4px 28px 14px}
-@media(max-width:640px){.leak-ref-wrap{padding-inline:18px}}
-.leak-ref-wrap h3{font-size:19px;font-weight:900;margin:18px 0 4px}
-.leak-ref-wrap .ref-note{color:var(--faint);font-size:13.5px;margin:0 0 12px}
-details.ref-item{border:1px solid var(--line);border-radius:14px;background:rgba(10,10,9,.45);margin-top:10px;overflow:hidden}
-details.ref-item>summary{cursor:pointer;font-weight:900;font-size:15.5px;padding:14px 18px;min-height:52px;display:flex;align-items:center;gap:10px;list-style:none}
-details.ref-item[open]>summary{border-bottom:1px solid var(--line);color:var(--gold2)}
-.ref-body{padding:4px 18px 18px}
-
-.guide{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-@media(max-width:920px){.guide{grid-template-columns:1fr}}
-.guide-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
-.guide-card h3{margin:0 0 8px;font-size:18px;font-weight:900;color:var(--gold2)}
-.guide-card p{margin:0;color:var(--muted);font-size:15px}
-.guide-card a{color:var(--gold);font-weight:800;text-decoration:none}
-
-.cta{
-  margin:56px 0 0;text-align:center;border-radius:26px;padding:48px 26px;
-  background:radial-gradient(640px 300px at 50% -80px, rgba(245,201,76,.22), transparent 65%),linear-gradient(165deg,#1e1c14,#141310);
-  border:1px solid var(--line2);
-}
-.cta h2{margin:0 0 8px;font-size:clamp(27px,4.6vw,40px);font-weight:900;line-height:1.4}
-.cta h2 .gold{color:var(--gold)}
-.cta p{margin:0 auto 26px;color:var(--muted);max-width:640px}
-.btn-wa{
-  display:inline-flex;align-items:center;gap:10px;text-decoration:none;
-  background:var(--gold);color:#141310;font-weight:900;font-size:18px;
-  padding:15px 36px;border-radius:999px;min-height:56px;transition:background .15s,transform .15s;
-}
-.btn-wa:hover{background:var(--gold2);transform:translateY(-2px)}
-
-footer.site{margin-top:64px;border-top:1px solid var(--line);background:rgba(14,14,12,.7)}
-.footer-in{display:flex;gap:20px;align-items:center;flex-wrap:wrap;padding:30px 0 36px}
-.footer-in .logo{font-size:20px}
-.footer-in nav{display:flex;gap:6px;flex-wrap:wrap;margin-inline-start:auto}
-.footer-in nav a{color:var(--muted);text-decoration:none;font-weight:700;font-size:14.5px;padding:8px 10px;min-height:40px;display:inline-flex;align-items:center;border-radius:999px}
-.footer-in nav a:hover{color:var(--gold2)}
-.footer-note{width:100%;color:var(--faint);font-size:13.5px;border-top:1px solid var(--line);padding-top:16px}
+label{display:block;font-size:14px;color:var(--muted);font-weight:700;margin-bottom:5px}
+.box{position:relative}
+.box input{width:100%;min-height:48px;border-radius:12px;border:1px solid var(--line2);background:var(--inset);color:var(--text);font:inherit;font-weight:800;padding:8px 12px 8px 54px}
+.box span{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--faint);font-size:13px}
+.results{background:rgba(10,10,9,.6);border:1px solid var(--line2);border-radius:16px;padding:18px}
+.r-main{font-size:38px;font-weight:900;color:var(--gold);line-height:1.2}
+.r-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}
+.r-item{background:rgba(244,241,232,.04);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.r-item small{display:block;color:var(--faint)}
+.r-item b{font-size:18px;color:var(--gold2)}
+.verdict{margin-top:12px;padding:10px 14px;border-radius:12px;background:var(--gold-dim);color:var(--gold2);font-weight:700}
+.stage-row{display:grid;grid-template-columns:1.5fr 1fr .8fr 38px;gap:8px;margin-bottom:8px}
+.stage-row input{width:100%;min-height:44px;border-radius:10px;border:1px solid var(--line2);background:var(--inset);color:var(--text);font:inherit;padding:6px 10px}
+.btn{font:inherit;font-weight:800;padding:9px 16px;border-radius:999px;border:1px solid var(--line2);background:var(--gold);color:#141310;cursor:pointer;margin-top:8px}
+.btn.ghost{background:transparent;color:var(--muted)}
+.bar-wrap{margin-top:18px}
+.bar-row{margin-bottom:10px}
+.bar-meta{display:flex;justify-content:space-between;font-size:14px;margin-bottom:4px}
+.track{height:20px;border-radius:999px;background:rgba(244,241,232,.06);overflow:hidden;border:1px solid var(--line)}
+.fill{height:100%;background:linear-gradient(90deg,#8a6d1f,var(--gold))}
+.leak-card{margin-top:10px;padding:14px;border-radius:14px;border:1px solid var(--line);background:rgba(10,10,9,.5)}
+.leak-card.top{border-color:rgba(255,122,107,.55)}
 </style>
 </head>
 <body>
-
 <header class="site">
   <div class="wrap header-in">
-    <a class="logo" href="#tools">Ahlam <span class="gold">Portfolio</span><small>PERFORMANCE MARKETING</small></a>
-    <nav class="main" aria-label="التنقل الرئيسي">
-      <a class="active" href="#tools" aria-current="page">الأدوات</a>
-      <a href="#tool-13">تحليل الفانيل</a>
+    <a class="logo" href="#top">Ahlam <span>Portfolio</span></a>
+    <nav>
+      <a class="active" href="#tools">الأدوات</a>
+      <a href="#tool-13">الفانيل</a>
       <a href="#toolsContainer">الحاسبات</a>
-      <a href="#guide">دليل الاستخدام</a>
-      <a class="wa" href="#cta">تواصل مباشر</a>
     </nav>
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="top">
   <section class="hero">
-    <span class="pill"><span class="dot"></span> بدون تسجيل — النتيجة بتتحسب وانت بتكتب</span>
-    <h1>حاسبات تسويق <span class="gold">مجانية</span><br>لقراءة أرقامك صح — أحلام</h1>
-    <p class="lead">١٣ أداة من صميم شغل التسويق بالأداء لمتاجر سلة وأمازون FBA وإعلانات التواصل: بناء الفانيل وتحليل التسريب مرحلة مرحلة، ROAS الحقيقي بعد المرتجعات، أقصى تكلفة عميل تقدر تدفعها، نقطة التعادل، وخطة السكيلنج. كلها بالريال السعودي وبمعادلات واضحة.</p>
-    <div class="hero-stats">
-      <span><b class="num">13</b> أداة شغالة</span>
-      <span>نتائج <b>فورية</b> أثناء الكتابة</span>
-      <span>العملة: <b>ر.س</b></span>
-      <span>مفيش بيانات بتتخزن</span>
-    </div>
+    <h1>حاسبات تسويق <span>مجانية</span> — أحلام</h1>
+    <p>١٣ أداة تفاعلية بالريال السعودي: تحليل الفانيل والتسريب، ROAS الحقيقي، نقطة التعادل، السكيلنج، جودة العملاء المحتملين والمزيد.</p>
   </section>
 
-  <div class="section-head" id="tools">
-    <h2>اختار الأداة</h2>
-    <p>اضغط على أي أداة توصلك ليها على طول</p>
-  </div>
-  <nav class="index-grid" aria-label="فهرس الأدوات" id="indexGrid">
-    <a class="index-card featured" href="#tool-13"><span class="n num">13</span><span><h3>بناء الفانيل وتحليل التسريب<span class="new-badge">جديد</span></h3><p>ابني قمعك من الظهور للطلب المستلم، واكتشف أنهي مرحلة بتسرّب عملاءك وفلوسك — وكم طلب وإيراد ضايعين فيها، وإزاي تصلّحها.</p></span><span class="go" aria-hidden="true">←</span></a>
-  </nav>
+  <div id="tools" class="index-grid"></div>
 
-  <section class="tool featured" id="tool-13" aria-label="بناء الفانيل وتحليل التسريب">
-    <div class="tool-head"><span class="n num">13</span>
-      <div><h2>بناء الفانيل وتحليل التسريب</h2>
-      <p class="sub">دخّل أرقام كل مرحلة من مدير الإعلانات ومتجرك، والأداة هتحسب التحويل والتسرب وتكلفة كل مرحلة، وتقولك أكبر تسريب مؤثر فين، ولو صلّحته للمعيار هتكسب كام طلب وإيراد — مع أشهر أسباب التسريب وحلول مقترحة مرتبة بالأولوية لكل مرحلة.</p></div>
-      <span class="tool-tag">جديد — تحليل تسريب</span></div>
-
-    <div class="funnel-body">
+  <section class="tool" id="tool-13">
+    <div class="tool-head">
+      <div style="display:flex;gap:12px;align-items:center"><span class="n">13</span><h2>بناء الفانيل وتحليل التسريب</h2></div>
+      <span class="tag">تفاعلي</span>
+    </div>
+    <div class="tool-body">
       <div>
-        <div class="funnel-top">
-          <div class="field"><label for="funnelSpend">الإنفاق الإعلاني في الفترة</label>
-            <div class="input-box"><input id="funnelSpend" type="number" inputmode="decimal" min="0" step="any" value="4500"><span class="unit">ر.س</span></div></div>
-          <div class="field"><label for="funnelAov">متوسط قيمة الطلب AOV</label>
-            <div class="input-box"><input id="funnelAov" type="number" inputmode="decimal" min="0" step="any" value="260"><span class="unit">ر.س</span></div></div>
+        <div class="inputs">
+          <div><label for="funnelSpend">الإنفاق الإعلاني</label><div class="box"><input id="funnelSpend" type="number" value="4500"><span>ر.س</span></div></div>
+          <div><label for="funnelAov">متوسط قيمة الطلب AOV</label><div class="box"><input id="funnelAov" type="number" value="260"><span>ر.س</span></div></div>
         </div>
-        <div class="stage-head" aria-hidden="true"><span>اسم المرحلة (قابل للتعديل)</span><span>العدد في الفترة</span><span>معيار التحويل للمرحلة اللي بعدها</span><span></span></div>
-        <div id="funnelStages"></div>
-        <div class="funnel-actions">
-          <button type="button" class="funnel-btn" id="funnelAdd">+ إضافة مرحلة</button>
-          <button type="button" class="funnel-btn ghost" id="funnelReset">إعادة الأرقام الافتراضية</button>
-        </div>
-        <div class="funnel-warn" id="funnelWarn" role="alert"></div>
+        <div id="funnelStages" style="margin-top:12px"></div>
+        <button type="button" class="btn" id="addStage">+ إضافة مرحلة</button>
+        <button type="button" class="btn ghost" id="resetStage">إعادة الافتراضي</button>
       </div>
-      <div class="results" id="funnelResults" aria-live="polite"></div>
+      <div class="results" id="funnelResults"></div>
     </div>
-
-    <div class="funnel-visual">
-      <h3>شكل الفانيل</h3>
-      <p class="scale-note">عرض الأشرطة بمقياس لوغاريتمي عشان المراحل الصغيرة تبان — الأرقام ونسب التحويل والتسرب مكتوبة بجانب كل مرحلة، والمرحلتان اللي بينهم أكبر تسريب مؤثر مظللة بالأحمر.</p>
-      <div id="funnelBars"></div>
-    </div>
-
-    <div class="leak-list-wrap">
-      <h3>تسريباتك مرتبة بالأثر — وإزاي تصلّح كل واحدة</h3>
-      <p class="scale-note" style="color:var(--faint);font-size:13.5px;margin:0">أضعف مرحلتين عندك مفتوحين بالكامل: أشهر الأسباب والحلول مرتبة، وابدأ دايمًا بـ«جرّب أولًا». باقي المراحل افتحها عند الحاجة.</p>
-      <div id="funnelLeaks"></div>
-    </div>
-
-    <div class="leak-ref-wrap">
-      <h3>أشهر أسباب التسريب في كل مرحلة</h3>
-      <p class="ref-note">مرجع سريع ترجعله في أي وقت، حتى من غير ما تدخّل أرقام. افتح المرحلة اللي شاكك فيها وشوف أسبابها وحلولها.</p>
-      <div id="leakRef"></div>
-    </div>
-
-    <div class="tool-foot"><div class="read-note"><b>إزاي تقرأ النتيجة:</b> أكبر سقوط عددي بيكون دايمًا في أول الفانيل وده طبيعي، فالحكم الحقيقي على <b>التسريب المؤثر</b>: المرحلة اللي تحويلها أقل من معيارها وتصليحها هيرجعلك أكبر عدد طلبات وإيراد.
-      <div class="formula">تحويل المرحلة = عددها ÷ عدد المرحلة اللي قبلها — التسرب = الفرق بين المرحلتين — تكلفة المرحلة = الإنفاق ÷ عددها — الطلبات الضائعة = الزيادة لو وصل التحويل للمعيار × نسبة وصول المرحلة للشراء فعليًا.</div></div>
-      <button type="button" class="copy-btn" id="funnelCopy">انسخ النتيجة</button></div>
+    <div class="bar-wrap" id="funnelBars"></div>
+    <div id="funnelLeaks"></div>
   </section>
 
   <div id="toolsContainer"></div>
-
-  <div class="section-head" id="guide">
-    <h2>أي أداة تستخدم إمتى؟</h2>
-    <p>دليل سريع قبل ما تبدأ</p>
-  </div>
-  <div class="guide">
-    <div class="guide-card">
-      <h3>عندك متجر وبيبيع؟</h3>
-      <p>ابدأ بـ<a href="#tool-13">بناء الفانيل وتحليل التسريب</a> عشان تعرف عملاءك بيضيعوا فين بالظبط، وبعدها <a href="#tool-1">ROAS الحقيقي</a> لربحك الفعلي بعد المرتجعات، و<a href="#tool-3">نقطة التعادل</a> عشان تحدد حدودك قبل ما تزود ميزانية.</p>
-    </div>
-    <div class="guide-card">
-      <h3>بتجمع عملاء محتملين؟</h3>
-      <p><a href="#tool-2">تكلفة العميل المستهدفة</a> بتقولك أقصى CPL مسموح، و<a href="#tool-6">جودة العملاء المحتملين</a> بتكشف تكلفة العميل الفعلي مش تكلفة الليد بس.</p>
-    </div>
-    <div class="guide-card">
-      <h3>هتكبّر أو هتبدأ؟</h3>
-      <p><a href="#tool-12">ميزانية إطلاق الاختبار</a> لبداية محسوبة، و<a href="#tool-4">مخطط السكيلنج</a> لما الحملة تكسب وعايز تكبّرها من غير ما تحرق الـROAS.</p>
-    </div>
-  </div>
-
-  <section class="cta" id="cta">
-    <h2>الأرقام مش مظبوطة؟<br><span class="gold">بورتفوليو أحلام — مراجعة وتدقيق أداء</span></h2>
-    <p>لو الحاسبات بيّنت إن فيه تسريب — ROAS منصة أعلى بكتير من الحقيقي، أو تكلفة عميل فوق الحد — راجع دراسات الحالة في ملف أحلام للتسويق بالأداء.</p>
-    <a class="btn-wa" href="#tool-13">ابدأ تحليل حملتك الآن</a>
-  </section>
 </main>
-
-<footer class="site">
-  <div class="wrap footer-in">
-    <a class="logo" href="#tools">Ahlam <span class="gold">Portfolio</span><small>PERFORMANCE MARKETING</small></a>
-    <nav aria-label="روابط التذييل">
-      <a href="#tools">الأدوات</a>
-      <a href="#tool-13">تحليل الفانيل</a>
-      <a href="#guide">دليل الاستخدام</a>
-    </nav>
-    <div class="footer-note">أحلام — حاسبات التسويق بالأداء بالريال السعودي. جميع الحسابات تتم محلياً في المتصفح.</div>
-  </div>
-</footer>
 
 <script>
 (function(){
-  const fmt = (n, d=0) => Number.isFinite(n) ? n.toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d}) : "—";
-  const sar = (n, d=0) => Number.isFinite(n) ? `${fmt(n,d)} ر.س` : "—";
+  const fmt = (n,d=0)=>Number.isFinite(n)?n.toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d}):"—";
+  const sar = (n,d=0)=>`${fmt(n,d)} ر.س`;
 
-  // 12 tools definitions
   const tools = [
-    {id:1, title:"ROAS الحقيقي بعد المرتجعات", tag:"عائد فعلي", sub:"احسب العائد الفعلي بعد خصم المرتجعات والطلبات الملغاة وتكلفة الشحن.",
-      fields:[{k:"spend",l:"الإنفاق الإعلاني",u:"ر.س",v:5000},{k:"rev",l:"إجمالي الإيراد",u:"ر.س",v:22000},{k:"ret",l:"نسبة المرتجع/الإلغاء",u:"%",v:12},{k:"ship",l:"تكلفة شحن/تحصيل إضافية",u:"ر.س",v:1200}],
-      calc:(v)=>{const netRev=v.rev*(1-v.ret/100)-v.ship;const roas=v.spend>0?netRev/v.spend:0;return{main:`${roas.toFixed(2)}x`,label:"ROAS الحقيقي",items:[{k:"الإيراد الصافي",v:sar(netRev)},{k:"الفرق عن الإنفاق",v:sar(netRev-v.spend)}],verdict:roas>=3?"عائد قوي ومناسب للتوسع":"يحتاج تحسين هامش الربح أو تقليل المرتجع"}}},
-    {id:2, title:"أقصى تكلفة عميل (CPA / CPL)", tag:"حدود الصرف", sub:"اعرف أعلى تكلفة تقدر تدفعها للحصول على عميل أو ليد بدون خسارة.",
-      fields:[{k:"aov",l:"متوسط قيمة الطلب",u:"ر.س",v:280},{k:"margin",l:"هامش الربح الإجمالي",u:"%",v:55},{k:"close",l:"نسبة إغلاق الليد",u:"%",v:20},{k:"target",l:"نسبة ربح مستهدفة من الهامش",u:"%",v:50}],
-      calc:(v)=>{const gp=v.aov*(v.margin/100);const maxCpa=gp*(v.target/100);const maxCpl=maxCpa*(v.close/100);return{main:sar(maxCpa),label:"أقصى CPA مسموح",items:[{k:"الربح الإجمالي للطلب",v:sar(gp)},{k:"أقصى CPL مسموح",v:sar(maxCpl)}],verdict:"أي تكلفة أعلى من هذا الحد تضغط على صافي الربح"}}},
-    {id:3, title:"حاسبة نقطة التعادل (Break-Even ROAS)", tag:"خط الأمان", sub:"كم ROAS تحتاجه حتى لا تخسر ولا تربح بناءً على هامش الربح.",
-      fields:[{k:"price",l:"سعر البيع",u:"ر.س",v:250},{k:"cogs",l:"تكلفة المنتج",u:"ر.س",v:85},{k:"ship",l:"تكلفة الشحن والتغليف",u:"ر.س",v:25},{k:"fees",l:"عمولات بوابة الدفع/المنصة",u:"ر.س",v:10}],
-      calc:(v)=>{const profit=v.price-v.cogs-v.ship-v.fees;const margin=v.price>0?profit/v.price:0;const beRoas=margin>0?1/margin:0;return{main:margin>0?`${beRoas.toFixed(2)}x`:"غير ممكن",label:"نقطة التعادل ROAS",items:[{k:"الربح قبل الإعلان",v:sar(profit)},{k:"نسبة الهامش",v:`${(margin*100).toFixed(1)}%`}],verdict:margin>0?`أي ROAS أعلى من ${beRoas.toFixed(2)}x يحقق ربحاً`:"التكاليف أعلى من سعر البيع"}}},
-    {id:4, title:"مخطط السكيلنج التدريجي", tag:"توسع آمن", sub:"توقع أثر زيادة الميزانية مع هبوط تدريجي محتمل في الكفاءة.",
-      fields:[{k:"spend",l:"الميزانية الحالية",u:"ر.س",v:3000},{k:"roas",l:"ROAS الحالي",u:"x",v:4.2},{k:"step",l:"نسبة الزيادة",u:"%",v:30},{k:"decay",l:"هبوط متوقع في الكفاءة",u:"%",v:10}],
-      calc:(v)=>{const nextSpend=v.spend*(1+v.step/100);const nextRoas=v.roas*(1-v.decay/100);const rev=nextSpend*nextRoas;return{main:sar(nextSpend),label:"الميزانية المقترحة",items:[{k:"ROAS المتوقع",v:`${nextRoas.toFixed(2)}x`},{k:"الإيراد المتوقع",v:sar(rev)}],verdict:"التوسع التدريجي 20-30% يحمي استقرار الحملة"}}},
-    {id:5, title:"حاسبة LTV مقابل CAC", tag:"قيمة العميل", sub:"قارن قيمة العميل على المدى الطويل بتكلفة اكتسابه.",
-      fields:[{k:"aov",l:"متوسط الطلب",u:"ر.س",v:240},{k:"freq",l:"عدد الطلبات سنوياً",u:"طلب",v:2.5},{k:"years",l:"مدة الاحتفاظ",u:"سنة",v:2},{k:"cac",l:"تكلفة اكتساب العميل CAC",u:"ر.س",v:120}],
-      calc:(v)=>{const ltv=v.aov*v.freq*v.years;const ratio=v.cac>0?ltv/v.cac:0;return{main:`${ratio.toFixed(1)} : 1`,label:"نسبة LTV إلى CAC",items:[{k:"إجمالي LTV",v:sar(ltv)},{k:"صافي بعد CAC",v:sar(ltv-v.cac)}],verdict:ratio>=3?"نسبة ممتازة للاستثمار طويل الأجل":"راجع الاحتفاظ أو خفّض CAC"}}},
-    {id:6, title:"جودة العملاء المحتملين (Lead-to-Sale)", tag:"مبيعات", sub:"احسب التكلفة الحقيقية للعميل الفعلي من حملات جمع البيانات.",
-      fields:[{k:"spend",l:"الإنفاق",u:"ر.س",v:4000},{k:"leads",l:"عدد الليدز",u:"ليد",v:200},{k:"qual",l:"نسبة التأهيل",u:"%",v:40},{k:"close",l:"نسبة الإغلاق",u:"%",v:15}],
-      calc:(v)=>{const buyers=Math.round(v.leads*(v.qual/100)*(v.close/100));const cpl=v.leads>0?v.spend/v.leads:0;const realCac=buyers>0?v.spend/buyers:0;return{main:sar(realCac),label:"تكلفة العميل الفعلي",items:[{k:"CPL الظاهر",v:sar(cpl)},{k:"العملاء الفعليون",v:fmt(buyers)}],verdict:"ركّز على جودة الاستهداف لا على أرخص CPL فقط"}}},
-    {id:7, title:"حاسبة نسبة التحويل (CVR) والطلبات", tag:"صفحة الهبوط", sub:"شوف أثر رفع التحويل بنسبة بسيطة على عدد الطلبات والإيراد.",
-      fields:[{k:"visits",l:"الزيارات",u:"زيارة",v:10000},{k:"cvr",l:"التحويل الحالي",u:"%",v:1.8},{k:"targetCvr",l:"التحويل المستهدف",u:"%",v:2.6},{k:"aov",l:"متوسط الطلب",u:"ر.س",v:220}],
-      calc:(v)=>{const cur=v.visits*(v.cvr/100);const tgt=v.visits*(v.targetCvr/100);const diffRev=(tgt-cur)*v.aov;return{main:`+${fmt(diffRev)}`,label:"إيراد إضافي متوقع",items:[{k:"الطلبات الحالية",v:fmt(cur,1)},{k:"الطلبات المستهدفة",v:fmt(tgt,1)}],verdict:"تحسين صفحة الهبوط غالباً أرخص من زيادة الميزانية"}}},
-    {id:8, title:"حاسبة CPM وCTR وCPC", tag:"كفاءة الإعلان", sub:"اربط تكلفة الألف ظهور ونسبة النقر بتكلفة النقرة الفعلية.",
-      fields:[{k:"cpm",l:"CPM",u:"ر.س",v:28},{k:"ctr",l:"CTR",u:"%",v:1.4},{k:"imp",l:"مرات الظهور",u:"ظهور",v:120000}],
-      calc:(v)=>{const clicks=v.imp*(v.ctr/100);const cpc=v.ctr>0?v.cpm/(v.ctr*10):0;const spend=(v.imp/1000)*v.cpm;return{main:sar(cpc,2),label:"CPC التقديري",items:[{k:"النقرات المتوقعة",v:fmt(clicks)},{k:"الإنفاق",v:sar(spend)}],verdict:"رفع CTR يقلل CPC حتى لو ارتفع CPM"}}},
-    {id:9, title:"حاسبة أثر الخصم على الربح", tag:"التسعير", sub:"كم طلب إضافي تحتاج لتعويض خصم معين؟",
-      fields:[{k:"price",l:"السعر الأصلي",u:"ر.س",v:200},{k:"margin",l:"الهامش الأصلي",u:"%",v:50},{k:"disc",l:"نسبة الخصم",u:"%",v:15},{k:"baseOrders",l:"الطلبات الأساسية",u:"طلب",v:100}],
-      calc:(v)=>{const origP=v.price*(v.margin/100)*v.baseOrders;const newPrice=v.price*(1-v.disc/100);const newMargin=Math.max(0,(newPrice-v.price*(1-v.margin/100))/newPrice);const needed=newMargin>0?origP/(newPrice*newMargin):0;return{main:fmt(needed,0),label:"الطلبات المطلوبة للتعادل",items:[{k:"السعر بعد الخصم",v:sar(newPrice)},{k:"الزيادة المطلوبة",v:`+${fmt(Math.max(0,needed-v.baseOrders),0)}`}],verdict:"الخصومات الكبيرة تتطلب قفزة حادة في الحجم"}}},
-    {id:10, title:"حاسبة ميزانية الشهر المستهدفة", tag:"تخطيط شهري", sub:"احسب الميزانية الإعلانية المطلوبة للوصول إلى هدف إيراد محدد.",
-      fields:[{k:"targetRev",l:"الإيراد الشهري المطلوب",u:"ر.س",v:150000},{k:"targetRoas",l:"ROAS المستهدف",u:"x",v:3.8},{k:"days",l:"عدد الأيام",u:"يوم",v:30}],
-      calc:(v)=>{const budget=v.targetRoas>0?v.targetRev/v.targetRoas:0;const daily=v.days>0?budget/v.days:0;return{main:sar(budget),label:"الميزانية الشهرية",items:[{k:"الميزانية اليومية",v:sar(daily)},{k:"متوسط الإيراد اليومي",v:sar(v.targetRev/Math.max(1,v.days))}],verdict:"وزّع الميزانية حسب أيام الذروة والمواسم"}}},
-    {id:11, title:"حاسبة عائد الشحن المجاني", tag:"سلة التسوق", sub:"هل رفع حد الشحن المجاني يزيد الربح أم يقلله؟",
-      fields:[{k:"aov",l:"متوسط السلة الحالي",u:"ر.س",v:190},{k:"threshold",l:"حد الشحن المجاني",u:"ر.س",v:250},{k:"adopt",l:"نسبة من يرفعون سلتهم",u:"%",v:35},{k:"shipCost",l:"تكلفة الشحن",u:"ر.س",v:25}],
-      calc:(v)=>{const uplift=(v.threshold-v.aov)*(v.adopt/100);const net=uplift-v.shipCost;return{main:sar(net),label:"صافي أثر الشحن المجاني",items:[{k:"متوسط الزيادة",v:sar(uplift)},{k:"السلة الجديدة",v:sar(v.aov+uplift)}],verdict:net>=0?"مفيد لرفع AOV":"تأكد من هامش ربح المنتجات الإضافية"}}},
-    {id:12, title:"ميزانية إطلاق الاختبار", tag:"اختبار إعلاني", sub:"قدّر ميزانية اختبار كافية لتقييم إعلان أو منتج بموضوعية.",
-      fields:[{k:"cpc",l:"متوسط CPC",u:"ر.س",v:1.8},{k:"clicksPerAd",l:"نقرات لكل إعلان",u:"نقرة",v:250},{k:"ads",l:"عدد الإعلانات/الزوايا",u:"إعلان",v:6}],
-      calc:(v)=>{const total=v.cpc*v.clicksPerAd*v.ads;return{main:sar(total),label:"ميزانية الاختبار المقترحة",items:[{k:"إجمالي النقرات",v:fmt(v.clicksPerAd*v.ads)},{k:"تكلفة الإعلان الواحد",v:sar(v.cpc*v.clicksPerAd)}],verdict:"لا تحكم على إعلان قبل وصوله لبيانات كافية"}}},
+    {id:1,title:"ROAS الحقيقي بعد المرتجعات",tag:"عائد فعلي",f:[{k:"spend",l:"الإنفاق",u:"ر.س",v:5000},{k:"rev",l:"الإيراد",u:"ر.س",v:22000},{k:"ret",l:"المرتجع",u:"%",v:12},{k:"ship",l:"شحن إضافي",u:"ر.س",v:1200}],c:v=>{const net=v.rev*(1-v.ret/100)-v.ship;const r=v.spend>0?net/v.spend:0;return{main:`${r.toFixed(2)}x`,label:"ROAS الحقيقي",a:sar(net),al:"الإيراد الصافي",b:sar(net-v.spend),bl:"صافي الفرق",msg:r>=3?"ممتاز للتوسع":"يحتاج خفض المرتجع"}}},
+    {id:2,title:"أقصى تكلفة عميل (CPA / CPL)",tag:"حدود الصرف",f:[{k:"aov",l:"متوسط الطلب",u:"ر.س",v:280},{k:"m",l:"الهامش",u:"%",v:55},{k:"cl",l:"نسبة الإغلاق",u:"%",v:20},{k:"t",l:"نسبة الربح",u:"%",v:50}],c:v=>{const gp=v.aov*(v.m/100);const cpa=gp*(v.t/100);return{main:sar(cpa),label:"أقصى CPA",a:sar(gp),al:"ربح الطلب",b:sar(cpa*(v.cl/100)),bl:"أقصى CPL",msg:"التزم بهذا الحد لحماية الهامش"}}},
+    {id:3,title:"نقطة التعادل (Break-Even ROAS)",tag:"خط الأمان",f:[{k:"p",l:"السعر",u:"ر.س",v:250},{k:"c",l:"التكلفة",u:"ر.س",v:85},{k:"s",l:"الشحن",u:"ر.س",v:25},{k:"fe",l:"الرسوم",u:"ر.س",v:10}],c:v=>{const pr=v.p-v.c-v.s-v.fe;const m=v.p>0?pr/v.p:0;const be=m>0?1/m:0;return{main:m>0?`${be.toFixed(2)}x`:"—",label:"نقطة التعادل",a:sar(pr),al:"الربح قبل الإعلان",b:`${(m*100).toFixed(1)}%`,bl:"نسبة الهامش",msg:"أي ROAS أعلى من هذا يحقق ربحاً"}}},
+    {id:4,title:"مخطط السكيلنج",tag:"توسع آمن",f:[{k:"sp",l:"الميزانية",u:"ر.س",v:3000},{k:"ro",l:"ROAS",u:"x",v:4.2},{k:"st",l:"الزيادة",u:"%",v:30},{k:"dc",l:"هبوط متوقع",u:"%",v:10}],c:v=>{const ns=v.sp*(1+v.st/100);const nr=v.ro*(1-v.dc/100);return{main:sar(ns),label:"الميزانية الجديدة",a:`${nr.toFixed(2)}x`,al:"ROAS المتوقع",b:sar(ns*nr),bl:"الإيراد المتوقع",msg:"الزيادة التدريجية تحفظ الاستقرار"}}},
+    {id:5,title:"LTV مقابل CAC",tag:"قيمة العميل",f:[{k:"aov",l:"متوسط الطلب",u:"ر.س",v:240},{k:"fr",l:"التكرار السنوي",u:"طلب",v:2.5},{k:"yr",l:"المدة",u:"سنة",v:2},{k:"cac",l:"CAC",u:"ر.س",v:120}],c:v=>{const ltv=v.aov*v.fr*v.yr;const rt=v.cac>0?ltv/v.cac:0;return{main:`${rt.toFixed(1)}:1`,label:"نسبة LTV:CAC",a:sar(ltv),al:"LTV",b:sar(ltv-v.cac),bl:"صافي بعد CAC",msg:rt>=3?"نسبة قوية":"عزّز الاحتفاظ"}}},
+    {id:6,title:"جودة العملاء المحتملين",tag:"مبيعات",f:[{k:"sp",l:"الإنفاق",u:"ر.س",v:4000},{k:"ld",l:"الليدز",u:"ليد",v:200},{k:"q",l:"التأهيل",u:"%",v:40},{k:"cl",l:"الإغلاق",u:"%",v:15}],c:v=>{const b=Math.max(1,Math.round(v.ld*(v.q/100)*(v.cl/100)));return{main:sar(v.sp/b),label:"تكلفة العميل الفعلي",a:sar(v.sp/Math.max(1,v.ld)),al:"CPL",b:fmt(b),bl:"العملاء",msg:"قِس الجودة لا السعر فقط"}}},
+    {id:7,title:"أثر رفع CVR",tag:"صفحة الهبوط",f:[{k:"vi",l:"الزيارات",u:"زيارة",v:10000},{k:"c1",l:"CVR الحالي",u:"%",v:1.8},{k:"c2",l:"CVR المستهدف",u:"%",v:2.6},{k:"aov",l:"AOV",u:"ر.س",v:220}],c:v=>{const d=(v.vi*(v.c2-v.c1)/100)*v.aov;return{main:`+${fmt(d)}`,label:"إيراد إضافي",a:fmt(v.vi*v.c1/100,1),al:"الطلبات الحالية",b:fmt(v.vi*v.c2/100,1),bl:"المستهدفة",msg:"تحسين الهبوط يرفع العائد"}}},
+    {id:8,title:"CPM وCTR وCPC",tag:"كفاءة الإعلان",f:[{k:"cpm",l:"CPM",u:"ر.س",v:28},{k:"ctr",l:"CTR",u:"%",v:1.4},{k:"imp",l:"الظهور",u:"ظهور",v:120000}],c:v=>{const cpc=v.ctr>0?v.cpm/(v.ctr*10):0;return{main:sar(cpc,2),label:"CPC التقديري",a:fmt(v.imp*v.ctr/100),al:"النقرات",b:sar((v.imp/1000)*v.cpm),bl:"الإنفاق",msg:"رفع CTR يخفض CPC"}}},
+    {id:9,title:"أثر الخصم على الربح",tag:"التسعير",f:[{k:"p",l:"السعر",u:"ر.س",v:200},{k:"m",l:"الهامش",u:"%",v:50},{k:"d",l:"الخصم",u:"%",v:15},{k:"o",l:"الطلبات",u:"طلب",v:100}],c:v=>{const np=v.p*(1-v.d/100);const nm=Math.max(.05,(np-v.p*(1-v.m/100))/Math.max(1,np));const req=(v.p*(v.m/100)*v.o)/(np*nm);return{main:fmt(req),label:"طلبات التعادل",a:sar(np),al:"السعر الجديد",b:`+${fmt(Math.max(0,req-v.o))}`,bl:"الزيادة المطلوبة",msg:"احذر من الخصم العشوائي"}}},
+    {id:10,title:"ميزانية الشهر المستهدفة",tag:"تخطيط شهري",f:[{k:"rev",l:"الإيراد المطلوب",u:"ر.س",v:150000},{k:"ro",l:"ROAS المستهدف",u:"x",v:3.8},{k:"d",l:"الأيام",u:"يوم",v:30}],c:v=>{const b=v.ro>0?v.rev/v.ro:0;return{main:sar(b),label:"الميزانية الشهرية",a:sar(b/Math.max(1,v.d)),al:"اليومية",b:sar(v.rev/Math.max(1,v.d)),bl:"إيراد اليوم",msg:"وزّعها حسب المواسم"}}},
+    {id:11,title:"عائد الشحن المجاني",tag:"سلة التسوق",f:[{k:"aov",l:"السلة الحالية",u:"ر.س",v:190},{k:"th",l:"الحد",u:"ر.س",v:250},{k:"ad",l:"الاستجابة",u:"%",v:35},{k:"sh",l:"تكلفة الشحن",u:"ر.س",v:25}],c:v=>{const up=(v.th-v.aov)*(v.ad/100);return{main:sar(up-v.sh),label:"صافي الأثر",a:sar(up),al:"زيادة متوقعة",b:sar(v.aov+up),bl:"السلة الجديدة",msg:"راقب هامش الإضافات"}}},
+    {id:12,title:"ميزانية إطلاق الاختبار",tag:"اختبار إعلاني",f:[{k:"cpc",l:"CPC",u:"ر.س",v:1.8},{k:"cl",l:"نقرات/إعلان",u:"نقرة",v:250},{k:"ads",l:"عدد الإعلانات",u:"إعلان",v:6}],c:v=>({main:sar(v.cpc*v.cl*v.ads),label:"ميزانية الاختبار",a:fmt(v.cl*v.ads),al:"إجمالي النقرات",b:sar(v.cpc*v.cl),bl:"تكلفة الإعلان",msg:"عينة كافية للحكم"}))}
   ];
 
-  const idxGrid = document.getElementById("indexGrid");
-  const container = document.getElementById("toolsContainer");
-  tools.forEach(t=>{
-    const a = document.createElement("a");
-    a.className = "index-card";
-    a.href = `#tool-${t.id}`;
-    a.innerHTML = `<span class="n num">${t.id}</span><span><h3>${t.title}</h3><p>${t.sub}</p></span><span class="go" aria-hidden="true">←</span>`;
-    idxGrid.appendChild(a);
+  const idx = document.getElementById("tools");
+  const cont = document.getElementById("toolsContainer");
+  idx.innerHTML = `<a class="index-card" href="#tool-13"><span class="n">13</span><div><h3>بناء الفانيل وتحليل التسريب</h3><p>اكتشف أكبر تسريب مؤثر في قمع المبيعات.</p></div></a>` +
+    tools.map(t=>`<a class="index-card" href="#tool-${t.id}"><span class="n">${t.id}</span><div><h3>${t.title}</h3><p>${t.tag}</p></div></a>`).join("");
 
-    const sec = document.createElement("section");
-    sec.className = "tool";
-    sec.id = `tool-${t.id}`;
-    sec.innerHTML = `
-      <div class="tool-head"><span class="n num">${t.id}</span><div><h2>${t.title}</h2><p class="sub">${t.sub}</p></div><span class="tool-tag">${t.tag}</span></div>
+  cont.innerHTML = tools.map(t=>`
+    <section class="tool" id="tool-${t.id}">
+      <div class="tool-head"><div style="display:flex;gap:12px;align-items:center"><span class="n">${t.id}</span><h2>${t.title}</h2></div><span class="tag">${t.tag}</span></div>
       <div class="tool-body">
-        <div class="inputs">${t.fields.map(f=>`<div class="field"><label for="t${t.id}_${f.k}">${f.l}</label><div class="input-box"><input id="t${t.id}_${f.k}" type="number" step="any" value="${f.v}"><span class="unit">${f.u}</span></div></div>`).join("")}</div>
+        <div class="inputs">${t.f.map(x=>`<div><label for="t${t.id}_${x.k}">${x.l}</label><div class="box"><input id="t${t.id}_${x.k}" type="number" step="any" value="${x.v}"><span>${x.u}</span></div></div>`).join("")}</div>
         <div class="results" id="res-${t.id}"></div>
       </div>
-      <div class="tool-foot"><div class="read-note">تحديث فوري أثناء الكتابة.</div><button type="button" class="copy-btn" data-copy="${t.id}">انسخ النتيجة</button></div>
-    `;
-    container.appendChild(sec);
+    </section>
+  `).join("");
 
-    const update = ()=>{
-      const vals = {};
-      t.fields.forEach(f=>vals[f.k]=parseFloat(document.getElementById(`t${t.id}_${f.k}`).value)||0);
-      const r = t.calc(vals);
-      document.getElementById(`res-${t.id}`).innerHTML = `
-        <div class="r-label">${r.label}</div>
-        <div class="r-main">${r.main}</div>
-        <div class="r-grid">${r.items.map(i=>`<div class="r-item"><div class="k">${i.k}</div><div class="v gold">${i.v}</div></div>`).join("")}</div>
-        <div class="verdict">${r.verdict}</div>
-      `;
+  tools.forEach(t=>{
+    const run=()=>{
+      const v={}; t.f.forEach(x=>v[x.k]=parseFloat(document.getElementById(`t${t.id}_${x.k}`).value)||0);
+      const r=t.c(v);
+      document.getElementById(`res-${t.id}`).innerHTML=`<small style="color:var(--faint)">${r.label}</small><div class="r-main">${r.main}</div><div class="r-grid"><div class="r-item"><small>${r.al}</small><b>${r.a}</b></div><div class="r-item"><small>${r.bl}</small><b>${r.b}</b></div></div><div class="verdict">${r.msg}</div>`;
     };
-    t.fields.forEach(f=>document.getElementById(`t${t.id}_${f.k}`).addEventListener("input",update));
-    update();
+    t.f.forEach(x=>document.getElementById(`t${t.id}_${x.k}`).addEventListener("input",run));
+    run();
   });
 
-  // Funnel Builder #13
-  const defaultStages = [
-    {label:"الظهور (Impressions)", count:120000, bench:2.0},
-    {label:"النقرات (Clicks)", count:2400, bench:35},
-    {label:"زيارة صفحة المنتج", count:840, bench:18},
-    {label:"إضافة للسلة", count:150, bench:40},
-    {label:"بدء الدفع", count:60, bench:55},
-    {label:"طلب مؤكد", count:33, bench:null},
+  const defStages = [
+    {label:"الظهور",count:120000,bench:2},
+    {label:"النقرات",count:2400,bench:35},
+    {label:"زيارة المنتج",count:840,bench:18},
+    {label:"إضافة للسلة",count:150,bench:40},
+    {label:"بدء الدفع",count:60,bench:55},
+    {label:"طلب مؤكد",count:33,bench:null}
   ];
-  let stages = JSON.parse(JSON.stringify(defaultStages));
-
-  const leakAdvice = [
-    {title:"الظهور ← النقرات (CTR)", first:"اختبار 3 زوايا إبداعية (Hook) مختلفة في أول 3 ثوانٍ.", causes:["ضعف العنوان أو الصورة الأولى","عدم تطابق الإعلان مع شريحة الجمهور"], fixes:["إبراز الفائدة أو المشكلة فوراً","استبعاد الفئات غير المستهدفة"]},
-    {title:"النقرات ← زيارة المنتج", first:"مراجعة سرعة التحميل وتطابق الرابط مع الإعلان.", causes:["بطء الصفحة على الجوال","اختلاف السعر أو العرض عن الإعلان"], fixes:["تفعيل الكاش وضغط الصور","توحيد رسالة الإعلان مع صفحة الهبوط"]},
-    {title:"زيارة المنتج ← السلة", first:"إبراز السعر، الضمان، ومدة الشحن فوق الطية.", causes:["غموض تفاصيل المنتج أو المقاسات","غياب التقييمات"], fixes:["إضافة صور واقعية ومقارنة سريعة","تسهيل زر الإضافة للسلة"]},
-    {title:"السلة ← الدفع", first:"إظهار خيارات الدفع السريع (Apple Pay / تابي / تمارا).", causes:["مصاريف شحن مفاجئة","إجبار العميل على إنشاء حساب"], fixes:["توضيح الشحن مبكراً","تفعيل الشراء السريع"]},
-    {title:"الدفع ← الطلب المؤكد", first:"تقليل الحقول المطلوبة وإزالة أي رسوم خفية.", causes:["تعطل بوابة الدفع","انقطاع الاتصال"], fixes:["اختبار الدفع على iOS وAndroid","إضافة دعم فوري واتساب"]},
-  ];
+  let st = JSON.parse(JSON.stringify(defStages));
 
   function renderFunnel(){
-    const spend = Math.max(0, parseFloat(document.getElementById("funnelSpend").value)||0);
-    const aov = Math.max(0, parseFloat(document.getElementById("funnelAov").value)||0);
-    const stagesEl = document.getElementById("funnelStages");
-    stagesEl.innerHTML = stages.map((s,i)=>`
+    const spend = parseFloat(document.getElementById("funnelSpend").value)||0;
+    const aov = parseFloat(document.getElementById("funnelAov").value)||0;
+    document.getElementById("funnelStages").innerHTML = st.map((s,i)=>`
       <div class="stage-row">
-        <input class="f-label" type="text" value="${s.label}" data-i="${i}" data-f="label">
-        <input class="f-count" type="number" min="0" step="any" value="${s.count}" data-i="${i}" data-f="count">
-        ${i<stages.length-1
-          ? `<div class="bench-wrap"><input type="number" min="0" max="100" step="any" value="${s.bench??20}" data-i="${i}" data-f="bench"><span class="unit">%</span></div>`
-          : `<div class="bench-none">—</div>`}
-        <button type="button" class="stage-remove" data-del="${i}" ${stages.length<=2?"disabled":""}>×</button>
+        <input type="text" value="${s.label}" data-i="${i}" data-k="label">
+        <input type="number" value="${s.count}" data-i="${i}" data-k="count">
+        ${i<st.length-1?`<input type="number" value="${s.bench??20}" data-i="${i}" data-k="bench">`:`<div style="text-align:center;color:var(--faint)">—</div>`}
+        <button type="button" class="btn ghost" style="margin:0;padding:0" data-d="${i}" ${st.length<=2?"disabled":""}>×</button>
       </div>
     `).join("");
-
-    stagesEl.querySelectorAll("input").forEach(inp=>{
-      inp.addEventListener("input",()=>{
-        const i = +inp.dataset.i, f = inp.dataset.f;
-        stages[i][f] = f==="label" ? inp.value : (parseFloat(inp.value)||0);
-        computeFunnel(spend, aov);
-      });
-    });
-    stagesEl.querySelectorAll("[data-del]").forEach(btn=>{
-      btn.addEventListener("click",()=>{
-        stages.splice(+btn.dataset.del,1);
-        renderFunnel();
-      });
-    });
-    computeFunnel(spend, aov);
+    document.querySelectorAll("#funnelStages input").forEach(el=>el.addEventListener("input",()=>{
+      const i=+el.dataset.i,k=el.dataset.k; st[i][k]=k==="label"?el.value:(parseFloat(el.value)||0); draw(spend,aov);
+    }));
+    document.querySelectorAll("[data-d]").forEach(b=>b.addEventListener("click",()=>{st.splice(+b.dataset.d,1);renderFunnel();}));
+    draw(spend,aov);
   }
-
-  function computeFunnel(spend, aov){
-    const orders = stages[stages.length-1]?.count || 0;
-    const rev = orders * aov;
-    const roas = spend>0 ? rev/spend : 0;
-    const leaks = [];
-    for(let i=0;i<stages.length-1;i++){
-      const cur = stages[i].count, nxt = stages[i+1].count;
-      const conv = cur>0 ? (nxt/cur)*100 : 0;
-      const bench = stages[i].bench ?? 20;
-      const gap = Math.max(0, bench - conv);
-      const reachFactor = nxt>0 ? (orders/nxt) : 0;
-      const lostOrders = cur>0 ? Math.max(0, ((bench/100)*cur - nxt) * reachFactor) : 0;
-      leaks.push({i, from:stages[i].label, to:stages[i+1].label, cur, nxt, conv, bench, gap, lostOrders, lostRev:lostOrders*aov});
+  function draw(spend,aov){
+    const orders=st[st.length-1]?.count||0, rev=orders*aov, roas=spend>0?rev/spend:0;
+    const leaks=[];
+    for(let i=0;i<st.length-1;i++){
+      const c=st[i].count,n=st[i+1].count,conv=c>0?(n/c)*100:0,b=st[i].bench??20;
+      const reach=n>0?orders/n:0, lost=c>0?Math.max(0,((b/100)*c-n)*reach):0;
+      leaks.push({i,from:st[i].label,to:st[i+1].label,conv,b,lost,revLost:lost*aov});
     }
-    leaks.sort((a,b)=>b.lostRev-a.lostRev);
-    const topIdx = leaks[0]?.i ?? -1;
-
-    document.getElementById("funnelResults").innerHTML = `
-      <div class="r-label">العائد التقديري من الفانيل</div>
-      <div class="r-main">${roas.toFixed(2)}x <small>(${sar(rev)})</small></div>
-      <div class="r-grid">
-        <div class="r-item"><div class="k">الطلبات المؤكدة</div><div class="v gold">${fmt(orders,0)}</div></div>
-        <div class="r-item"><div class="k">إيراد ضائع تقديري</div><div class="v neg">${sar(leaks.reduce((s,x)=>s+x.lostRev,0))}</div></div>
-      </div>
-      <div class="verdict ${topIdx>=0 && leaks[0].lostRev>0 ? "bad":"good"}">
-        ${topIdx>=0 && leaks[0].lostRev>0 ? `أكبر تسريب مؤثر بين «${leaks[0].from}» و«${leaks[0].to}»` : "تحويل الفانيل متوافق مع المعايير المدخلة"}
-      </div>
-    `;
-
-    const maxLog = Math.max(1, Math.log10(Math.max(...stages.map(s=>s.count),10)));
-    document.getElementById("funnelBars").innerHTML = stages.map((s,i)=>{
-      const pct = Math.max(6, (Math.log10(Math.max(s.count,1))/maxLog)*100);
-      const isLeak = i===topIdx;
-      const tr = i<stages.length-1 ? leaks.find(l=>l.i===i) : null;
-      return `
-        <div class="fbar-row ${isLeak?"leak":""}">
-          <div class="fbar-meta"><span class="fname">${s.label}</span><span class="fcount">${fmt(s.count)}</span><span class="fcost">تكلفة: ${s.count>0?sar(spend/s.count,2):"—"}</span></div>
-          <div class="fbar-track"><div class="fbar-fill" style="width:${pct}%"></div></div>
-        </div>
-        ${tr ? `<div class="ftrans"><span class="arrow">↓</span> تحويل <b>${tr.conv.toFixed(1)}%</b> (المعيار ${tr.bench}%) <span class="${tr.conv>=tr.bench?"ok":"below"}">${tr.conv>=tr.bench?"ضمن المعيار":"أقل من المعيار"}</span></div>` : ""}
-      `;
-    }).join("");
-
-    document.getElementById("funnelLeaks").innerHTML = leaks.map((l,rank)=>{
-      const adv = leakAdvice[l.i] || leakAdvice[leakAdvice.length-1];
-      const openAttr = rank<2 ? "open" : "";
-      return `
-        <div class="leak-item ${rank===0?"top":""}">
-          <div class="rank">${rank+1}</div>
-          <div>
-            <h4>${l.from} ← ${l.to} ${rank===0?'<span class="leak-priority">الأولوية القصوى</span>':rank===1?'<span class="leak-priority second">الثانية</span>':""}</h4>
-            <div class="leak-nums">التحويل: <b>${l.conv.toFixed(1)}%</b> (المعيار ${l.bench}%) • طلبات ضائعة تقديرية: <b>${fmt(l.lostOrders,1)}</b> • إيراد ضائع: <b>${sar(l.lostRev)}</b></div>
-            <details class="leak-more" ${openAttr}>
-              <summary>عرض الأسباب والحلول المقترحة</summary>
-              <div class="leak-guide">
-                <div class="lg-box"><h5>أشهر الأسباب</h5><ul>${adv.causes.map(c=>`<li>${c}</li>`).join("")}</ul></div>
-                <div class="lg-box"><h5>خطوات الإصلاح</h5><ol><li><span class="try-first">جرّب أولاً</span>${adv.first}</li>${adv.fixes.map(f=>`<li>${f}</li>`).join("")}</ol></div>
-              </div>
-            </details>
-          </div>
-        </div>
-      `;
-    }).join("");
-
-    document.getElementById("leakRef").innerHTML = leakAdvice.map(a=>`
-      <details class="ref-item">
-        <summary><span class="ref-arrow">←</span>${a.title}</summary>
-        <div class="ref-body">
-          <div class="leak-guide">
-            <div class="lg-box"><h5>أشهر الأسباب</h5><ul>${a.causes.map(c=>`<li>${c}</li>`).join("")}</ul></div>
-            <div class="lg-box"><h5>خطوات الإصلاح</h5><ol><li><span class="try-first">جرّب أولاً</span>${a.first}</li>${a.fixes.map(f=>`<li>${f}</li>`).join("")}</ol></div>
-          </div>
-        </div>
-      </details>
-    `).join("");
+    leaks.sort((a,b)=>b.revLost-a.revLost);
+    const top=leaks[0]?.i??-1;
+    document.getElementById("funnelResults").innerHTML=`<small style="color:var(--faint)">ROAS التقديري</small><div class="r-main">${roas.toFixed(2)}x</div><div class="r-grid"><div class="r-item"><small>الطلبات</small><b>${fmt(orders)}</b></div><div class="r-item"><small>إيراد ضائع تقديري</small><b>${sar(leaks.reduce((s,x)=>s+x.revLost,0))}</b></div></div><div class="verdict">${top>=0?`أكبر تسريب: ${leaks[0].from} ← ${leaks[0].to}`:"ممتاز"}</div>`;
+    const maxV=Math.max(...st.map(x=>x.count),1);
+    document.getElementById("funnelBars").innerHTML=st.map((s,i)=>`<div class="bar-row"><div class="bar-meta"><span>${s.label}</span><b>${fmt(s.count)}</b></div><div class="track"><div class="fill" style="width:${Math.max(5,(s.count/maxV)*100)}%;${i===top?"background:var(--red)":""}"></div></div></div>`).join("");
+    document.getElementById("funnelLeaks").innerHTML=leaks.map((l,idx)=>`<div class="leak-card ${idx===0?"top":""}"><b>${idx+1}. ${l.from} ← ${l.to}</b> — تحويل ${l.conv.toFixed(1)}% (المعيار ${l.b}%) • إيراد ضائع: ${sar(l.revLost)}</div>`).join("");
   }
-
-  document.getElementById("funnelSpend").addEventListener("input",()=>renderFunnel());
-  document.getElementById("funnelAov").addEventListener("input",()=>renderFunnel());
-  document.getElementById("funnelAdd").addEventListener("click",()=>{stages.splice(stages.length-1,0,{label:"مرحلة إضافية",count:100,bench:30});renderFunnel();});
-  document.getElementById("funnelReset").addEventListener("click",()=>{stages=JSON.parse(JSON.stringify(defaultStages));renderFunnel();});
-  document.getElementById("funnelCopy").addEventListener("click",()=>{
-    const txt = document.getElementById("funnelResults").innerText;
-    navigator.clipboard?.writeText(txt);
-  });
-  document.querySelectorAll("[data-copy]").forEach(btn=>{
-    btn.addEventListener("click",()=>{
-      const txt = document.getElementById(`res-${btn.dataset.copy}`)?.innerText || "";
-      navigator.clipboard?.writeText(txt);
-    });
-  });
-
+  document.getElementById("funnelSpend").addEventListener("input",renderFunnel);
+  document.getElementById("funnelAov").addEventListener("input",renderFunnel);
+  document.getElementById("addStage").addEventListener("click",()=>{st.splice(st.length-1,0,{label:"مرحلة إضافية",count:100,bench:30});renderFunnel();});
+  document.getElementById("resetStage").addEventListener("click",()=>{st=JSON.parse(JSON.stringify(defStages));renderFunnel();});
   renderFunnel();
 })();
 </script>
